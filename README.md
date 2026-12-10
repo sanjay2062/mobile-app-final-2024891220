@@ -10,6 +10,12 @@ A recipe explorer for the Mobile App Design final project.
 | Flutter | 3.50.1, stable channel |
 | Dart | 3.14.0 |
 
+First line of `flutter --version` from the development setup:
+
+```text
+Flutter 3.50.1 • channel stable • https://github.com/flutter/flutter.git
+```
+
 ## Features
 
 - Browse food categories with pictures.
@@ -66,6 +72,9 @@ verification is still pending.
 The profile photo is configured in lib/app_info.dart and registered through
 pubspec.yaml's assets section.
 
+To use the student's own photo, replace assets/image.jpg with the intended JPG
+image while keeping the same filename.
+
 ## Code checks
 
 ```bash
@@ -82,9 +91,18 @@ The tests cover ingredient quantities, blank and missing fields, country
 fallback, and JSON encoding and decoding of favorite summaries. They use sample
 data without making API requests.
 
+## Manual checks before submission
+
+- [ ] Run a fresh GitHub clone on an Android or iOS emulator.
+- [ ] Save a favorite, fully close and reopen the app, and confirm it remains.
+- [ ] Remove a favorite, restart again, and confirm the removal remains.
+- [ ] Disable the emulator's network, trigger a request, and confirm a readable
+      error and Retry button appear. Restore the network and confirm Retry works.
+- [ ] Confirm the About screen shows the intended student photo.
+
 ## Screenshots
 
-Add three screenshots taken from the running app at these exact paths.
+The screenshots below show the category grid, full recipe, and saved favorites.
 
 ### Home
 

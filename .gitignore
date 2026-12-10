@@ -3,6 +3,10 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+.idea/
+*.iml
+*.ipr
+*.iws
 
 ### Eclipse ###
 .apt_generated
@@ -33,3 +37,33 @@ bin/
 /build/
 /.dart_tool/
 /.flutter-plugins-dependencies
+.flutter-plugins
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Widget Preview related
+.widget_preview/
+
+# Symbol and obfuscation files
+app.*.symbols
+app.*.map.json
+
+# Android build output
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+### Miscellaneous ###
+*.class
+*.log
+*.pyc
+*.swp
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
