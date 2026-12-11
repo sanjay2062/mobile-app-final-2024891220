@@ -108,9 +108,10 @@ The screenshots below show the category grid, full recipe, and saved favorites.
 
 ![Saved favorites](docs/screenshots/favorites.png)
 
-#Optional Features
-Pull-to-refresh on the category meal list.
-Random Meal button on Home that opens a random recipe.
+## Optional Features
+
+- Pull-to-refresh on the category meal list.
+- Random Meal button on Home that opens a random recipe.
 
 ## Data source
 
