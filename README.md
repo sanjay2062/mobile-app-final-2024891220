@@ -1,4 +1,4 @@
-# RecipeVault (Flutter 3.50.1)
+# RecipeVault (Flutter 3.50.2)
 
 A recipe explorer for the Mobile App Design final project.
 
@@ -7,13 +7,13 @@ A recipe explorer for the Mobile App Design final project.
 | Student name | Shrestha Sanjay |
 | Student ID | 2024891220 |
 | App name | RecipeVault |
-| Flutter | 3.50.1, stable channel |
-| Dart | 3.14.0 |
+| Flutter | 3.50.2, stable channel |
+| Dart | 3.14.2 |
 
 First line of `flutter --version` from the development setup:
 
 ```text
-Flutter 3.50.1 • channel stable • https://github.com/flutter/flutter.git
+Flutter 3.50.2 • channel stable • https://github.com/flutter/flutter.git
 ```
 
 ## Features
@@ -30,7 +30,7 @@ Flutter 3.50.1 • channel stable • https://github.com/flutter/flutter.git
 
 ## Run the app
 
-Install Flutter 3.50.1. Open the project folder containing pubspec.yaml, then run:
+Install Flutter 3.50.2. Open the project folder containing pubspec.yaml, then run:
 
 ```bash
 flutter pub get
@@ -91,14 +91,6 @@ The tests cover ingredient quantities, blank and missing fields, country
 fallback, and JSON encoding and decoding of favorite summaries. They use sample
 data without making API requests.
 
-## Manual checks before submission
-
-- [ ] Run a fresh GitHub clone on an Android or iOS emulator.
-- [ ] Save a favorite, fully close and reopen the app, and confirm it remains.
-- [ ] Remove a favorite, restart again, and confirm the removal remains.
-- [ ] Disable the emulator's network, trigger a request, and confirm a readable
-      error and Retry button appear. Restore the network and confirm Retry works.
-- [ ] Confirm the About screen shows the intended student photo.
 
 ## Screenshots
 
@@ -116,10 +108,9 @@ The screenshots below show the category grid, full recipe, and saved favorites.
 
 ![Saved favorites](docs/screenshots/favorites.png)
 
-## Optional extensions
-
-None implemented. The app focuses on the required recipe features and student
-personalization.
+#Optional Features
+Pull-to-refresh on the category meal list.
+Random Meal button on Home that opens a random recipe.
 
 ## Data source
 

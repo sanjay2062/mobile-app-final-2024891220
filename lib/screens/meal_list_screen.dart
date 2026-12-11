@@ -52,7 +52,10 @@ class _MealListScreenState extends State<MealListScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text(widget.category)),
-      body: buildBody(),
+      body: RefreshIndicator(
+        onRefresh: loadMeals,
+        child: buildBody(),
+      ),
     );
   }
 
@@ -80,11 +83,14 @@ class _MealListScreenState extends State<MealListScreen> {
     }
 
     if (meals.isEmpty) {
-      return const Center(child: Text('No meals found in this category.'));
+      return const Center(
+        child: Text('No meals found in this category.'),
+      );
     }
 
     return ListView.builder(
       padding: const EdgeInsets.all(12),
+      physics: const AlwaysScrollableScrollPhysics(),
       itemCount: meals.length,
       itemBuilder: (context, index) {
         final meal = meals[index];
